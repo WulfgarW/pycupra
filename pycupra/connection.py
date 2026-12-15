@@ -644,7 +644,7 @@ class Connection:
                 self._LOGGER.debug("Could not fetch personal information.")
 
             loop = asyncio.get_running_loop()
-            #await loop.run_in_executor(None, self.writeTokenFile, client)
+            await loop.run_in_executor(None, self.writeTokenFile, client)
         except PyCupraEULAException:
             if "consent" in location:
                 self._LOGGER.warning(

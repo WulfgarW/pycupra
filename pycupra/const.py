@@ -25,11 +25,11 @@ CLIENT_LIST = {
 
 XCLIENT_ID = "3c756d46-f1ba-4d78-9f9a-cff0d5292d51@apps_vw-dilab.com"
 XAPPVERSION_CUPRA = "3.0.2"
-XAPPVERSION_SEAT = "2.23.1"
+XAPPVERSION_SEAT = "3.0.2"
 XAPPNAME_CUPRA = "com.cupra.mycupra"
-XAPPNAME_SEAT = "com.seat.myseat"
+XAPPNAME_SEAT = "com.seat.myseat.ola"
 USER_AGENT_CUPRA = "(Android 14; SM-G960F; samsung) Mobile" 
-USER_AGENT_SEAT = "OLASeat/2.23.1 (Android 14; SM-G960F; samsung) Mobile" 
+USER_AGENT_SEAT = "OLASeat/3.0.2 (Android 14; SM-G960F; samsung) Mobile" 
 APP_URI = "https://ola.prod.code.seat.cloud.vwgroup.com"
 
 HEADERS_SESSION = {
